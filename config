@@ -1,0 +1,9 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/Raju269/final-year-project-2026.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
